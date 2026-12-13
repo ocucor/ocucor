@@ -9,7 +9,7 @@
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=ocucor&style=flat-square&color=c4a7e7&label=profile+views" alt="profile views"/>
-<a href="https://discord.com/user/824840900987060224" title="ottergrl."><img src="https://img.shields.io/badge/discord-ottergrl.-c4a7e7?style=flat-square&logo=discord&logoColor=white&labelColor=191724" alt="Discord: ottergrl."/></a>
+<a href="https://discord.com/users/824840900987060224" title="ottergrl."><img src="https://img.shields.io/badge/discord-ottergrl.-c4a7e7?style=flat-square&logo=discord&logoColor=white&labelColor=191724" alt="Discord: ottergrl."/></a>
 
 <a href="https://ko-fi.com/efwxx"><img height="36" src="https://storage.ko-fi.com/cdn/brandasset/v2/support_me_on_kofi_blue.png" alt="Support me on Ko-fi"/></a>
 
